@@ -59,8 +59,8 @@ input.addEventListener('change', async (e) => {
 ```html
 <!-- No install needed, reference directly -->
 <script>
-  const CORE_URL = 'https://cdn.jsdelivr.net/gh/YOUR_USERNAME/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.js';
-  const WASM_URL = 'https://cdn.jsdelivr.net/gh/YOUR_USERNAME/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.wasm';
+  const CORE_URL = 'https://cdn.jsdelivr.net/gh/anirudh94100/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.js';
+  const WASM_URL = 'https://cdn.jsdelivr.net/gh/anirudh94100/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.wasm';
 </script>
 ```
 
