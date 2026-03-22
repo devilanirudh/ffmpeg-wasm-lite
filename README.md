@@ -150,4 +150,6 @@ If you're deploying to **Cloudflare Pages** (25 MB per-file limit), **Vercel** (
 
 - FFmpeg: LGPL v2.1+ / GPL v2+ (this build uses `--enable-gpl` for x264)
 - x264: GPL v2+
-- This project's wrapper code: MIT
+- Build scripts and Emscripten bindings: from [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) (MIT, Copyright © ffmpegwasm)
+- `ffmpeg-worker.js`: adapted from [@ffmpeg/ffmpeg](https://github.com/ffmpegwasm/ffmpeg.wasm/tree/main/packages/ffmpeg) (MIT, Copyright © ffmpegwasm)
+- This project's wrapper code (`video-compress.ts`): MIT
