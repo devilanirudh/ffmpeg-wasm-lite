@@ -18,7 +18,7 @@
   "license": "GPL-2.0-or-later",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anirudh94100/ffmpeg-wasm-lite.git"
+    "url": "https://github.com/devilanirudh/ffmpeg-wasm-lite.git"
   },
   "files": [
     "dist/**/*",

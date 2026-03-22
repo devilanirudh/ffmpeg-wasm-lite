@@ -8,6 +8,7 @@ A minimal, pre-built [FFmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) di
 | Core JS | ~180 KB | ~84 KB |
 | Codecs | Everything | x264 encoder + common decoders |
 | Use case | General purpose | Video → compressed MP4 |
+| Cloudflare Pages (25 MB limit) | Won't deploy | Works perfectly |
 
 ## What's included
 
@@ -59,8 +60,8 @@ input.addEventListener('change', async (e) => {
 ```html
 <!-- No install needed, reference directly -->
 <script>
-  const CORE_URL = 'https://cdn.jsdelivr.net/gh/anirudh94100/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.js';
-  const WASM_URL = 'https://cdn.jsdelivr.net/gh/anirudh94100/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.wasm';
+  const CORE_URL = 'https://cdn.jsdelivr.net/gh/devilanirudh/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.js';
+  const WASM_URL = 'https://cdn.jsdelivr.net/gh/devilanirudh/ffmpeg-wasm-lite@main/dist/umd/ffmpeg-core.wasm';
 </script>
 ```
 
@@ -137,9 +138,13 @@ Edit `docker/Dockerfile` — the `--enable-decoder`, `--enable-demuxer`, etc. fl
 
 ## Why this exists
 
-The official `@ffmpeg/ffmpeg` npm package bundles a 32 MB WASM file that includes every codec FFmpeg supports. For the common use case of "compress user-uploaded video to a reasonable size before sending to a server," you don't need VP8/VP9/AV1 *encoders*, subtitle rendering, or audio codecs. You just need to *decode* whatever the user throws at you and *encode* to H.264 MP4.
+The official `@ffmpeg/ffmpeg` npm package bundles a **32 MB WASM** file that includes every codec FFmpeg supports. For the common use case of "compress user-uploaded video to a reasonable size before sending to a server," you don't need VP8/VP9/AV1 *encoders*, subtitle rendering, or audio codecs. You just need to *decode* whatever the user throws at you and *encode* to H.264 MP4.
 
 This project strips FFmpeg down to exactly that — broad input format support with a single, efficient output codec.
+
+### Cloudflare Pages & other edge platforms
+
+If you're deploying to **Cloudflare Pages** (25 MB per-file limit), **Vercel** (50 MB serverless limit), or similar edge platforms, the full 32 MB `ffmpeg-core.wasm` simply won't deploy. At **7.3 MB**, this lite build fits comfortably within those limits while still supporting virtually every input video format your users will upload. If you're building any video tool on these platforms — compression, trimming, format conversion — this is purpose-built for you.
 
 ## License
 
