@@ -1,0 +1,30 @@
+{
+  "name": "ffmpeg-wasm-lite",
+  "version": "1.0.0",
+  "description": "Minimal FFmpeg.wasm build (~7 MB) for client-side video compression. Broad input format support, H.264 MP4 output.",
+  "keywords": [
+    "ffmpeg",
+    "wasm",
+    "webassembly",
+    "video",
+    "compression",
+    "browser",
+    "client-side",
+    "h264",
+    "mp4",
+    "transcode"
+  ],
+  "author": "devilanirudh",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devilanirudh/ffmpeg-wasm-lite.git"
+  },
+  "files": [
+    "dist/**/*",
+    "examples/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "dist/ffmpeg-worker.js"
+}

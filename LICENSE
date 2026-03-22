@@ -1,0 +1,18 @@
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 2, June 1991
+
+ Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
+ 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+This project includes code from FFmpeg (LGPL/GPL) and x264 (GPL v2+).
+The --enable-gpl flag is used in the build, making the combined work GPL v2+.
+
+The wrapper code (ffmpeg-worker.js, video-compress.ts, build scripts) is
+provided under the MIT license for maximum reusability, but the compiled
+WASM binary is subject to GPL v2+ due to the x264 dependency.
+
+See:
+- https://www.ffmpeg.org/legal.html
+- https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
